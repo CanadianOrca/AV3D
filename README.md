@@ -1,5 +1,9 @@
 ># PROJECT AV3D (Acoustic Levitation Volumetric Display)
 
+
+![AV3D banner](docs/assets/A3VDbanner.png)
+
+
 ### Basic intro
 
 Basic Intro:
@@ -10,7 +14,7 @@ This is our Hackclub **Fallen** project, that will hopefully let *us* go to **Sh
 ---
 
 ## Disclaimer
->Before we start, this project was inspired by DanFoisy's [VATP project](https://github.com/danfoisy/vdatp), all material created thereafter is original to the [team](#Team). (they are here in the [credits](#Credits))
+>This project was inspired by DanFoisy's [VDATP project](https://github.com/danfoisy/vdatp), all material created thereafter is original to the [team](#Team). (they are here in the [credits](#Credits))
 
 ---
 
@@ -90,7 +94,8 @@ How the work is split:
 - **74AHC595 shift registers:** 18 shift registers per board, (36 total) they turn the FPGA's signals into 144 separate channels.
 - **TC4428A drivers:** (one per transducer) switch 12 V to drive each transducer, these drivers make the sound loud enough to trap the polystyrene bead.
 - **RGB LEDs:** 3 RGB LEDS on the top board that lights up the bead.
-
+- **Custom PCB for AV3D**: 2 PCB boards designed in KiCad, assembled by JLCPCB, each holding 144 transducers, one facing the bead from the top, other facing the bottom.
+- **Mean Well GST160A12-R7B, 12 V desktop adapter**: Main power supply unit that runs both PCBs.
 
 ---
 
@@ -105,7 +110,7 @@ How the work is split:
 ### PCB
 | Front (transducer side) | Back (driver side) |
 | --- | --- |
-| ![PCB front](https://media.discordapp.net/attachments/1565561822726332416/1571270647471145042/Screenshot_2026-11-14_at_2.08.30_PM.png?ex=6afa1f53&is=6af8cdd3&hm=6626a6bbd38433688cbfcf31b51809ddb0e475d49872c4cd565328772fe5235f&quality=lossless) | ![PCB back](https://media.discordapp.net/attachments/1565561822726332416/1571270647471145042/Screenshot_2026-11-14_at_2.08.30_PM.png?ex=6afa1f53&is=6af8cdd3&hm=6626a6bbd38433688cbfcf31b51809ddb0e475d49872c4cd565328772fe5235f&quality=lossless) |
+| ![PCB front](docs/assets/Screenshot_2026-11-14_at_2.08.30_PM.png) | ![PCB back](docs/assets/Screenshot_2026-11-14_at_2.08.46_PM.png) |
 
 ### Board map
 What each part of the board does:
@@ -164,27 +169,29 @@ Coming soon: photos of the finished build.
 
 | **Sound**| |
 | ---| --- |
-|Transducer |Manorshi MSO-P1Z1040DH07T 10 mm 40 kHz transducers × 330 (288 used) |
-|  Drivers |TC4428A drivers × 288 (PCB) |
+| Transducer |Manorshi MSO-P1Z1040DH07T 10 mm 40 kHz transducers × 330 (288 used) |
+|  Drivers |TC4428A drivers (288 on PCB) |
 
 |**Control**  | |
 | ---| --- |
 | Controller | Raspberry Pi Zero 2 W (SPI to the boards) |
-| FPGAs | Tang Nano 20K (1 per board) |
-| Shift Register|TI SN74AHC595 (on the PCB) |
+| FPGAs | Tang Nano 20K (1 per board, 2 total) |
+|PCBs| two custom made PCB boards by JLCPCB |
+| Shift Register|TI SN74AHC595 (18 on the PCB) |
 
 | **Power**| |
 | ---| --- |
-|Power supply |Mean Well GST160A12-R7B, 12 V 11.5 A adapter × 1  |
+|Power supply |Mean Well GST160A12-R7B, 12 V 11.5 A adapter|
 | Fuse|5 A slow-blow Fuse|
 
 | **Lighting**| |
 |--- |--- |
-|LEDS |6-pin 3 W RGB LEDs |
+|LEDs |1 W 6-pin RGB LEDs |
 
 | **USE**| |
 |--- |--- |
 |Foam beads | Polystyrene foam beads, 1–3 mm|
+|Custom made frame| Holds the two PCBs|
 
 ---
 
@@ -194,9 +201,10 @@ Coming soon: photos of the finished build.
 |---|---|
 | `hardware/kicad/` | KiCad PCB files, Gerbers and assembly files |
 | `cad/` | CAD files for the frame of AV3D |
-| `firmware/fpga` | Verilog code for the Tang Nano 20K |
-| `firmware/pi` | Python code for the Raspberry Pi |
+| `firmware/fpga/` | Verilog code for the Tang Nano 20K |
+| `firmware/pi/` | Python code for the Raspberry Pi |
 | `docs/` | Design notes and channel map |
+| `assets/`| Photos, images, banner and poster for AV3D|
 | `bom.csv` | parts list with prices |
 
 ---
@@ -215,7 +223,7 @@ Coming soon: photos of the finished build.
 ----
 ## Team
 - [CanadianOrca](https://github.com/CanadianOrca) (Jason Cui) – Primary Lead, Firmware
-- [nodmyhead](https://github.com/awau2011) (Andre Au) – Secondary Lead, CAD Design
+- [awau2011](https://github.com/awau2011) (Andre Au) – Secondary Lead, CAD Design
 - [harishmaharaja24](https://github.com/harishmaharaja24) (Harish Maharaja) – PCB Design, Electronics
 - [Salestics](https://github.com/Salestics) (Lucas Huang) –  Planning, Administration
 
