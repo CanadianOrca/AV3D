@@ -232,3 +232,4 @@ Coming soon: photos of the finished build.
 - Dan Foisy's [VDATP](https://github.com/danfoisy/vdatp), the open-source build that got us started.
 - Hirayama et al., "A volumetric display for visual, tactile and audio presentation using acoustic trapping", *Nature* (2019), the research paper we used to research about the idea of AV3D
 - Hack Club, for running Fallen 💖.
+- https://www.onshape.com/en/
