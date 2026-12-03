@@ -1,9 +1,9 @@
 """
 Keyboard Control
 
-python3 av3d.cli real board on pi
-python3 av3d.cli --pretend -v no hardware, prints the bytes (computer)
-python3 av3d.cli --focus --boards top one board, plain focus
+python3 -m av3d.cli real board on pi
+python3 -m av3d.cli --pretend -v no hardware, prints the bytes (computer)
+python3 -m av3d.cli --focus --boards top one board, plain focus
 
 Catching the bead: press h (trap holds in centre), put the bead in slowly with tweezers
 nudge it gently then pick a shape. The shape starts slowly from where the bead is and
@@ -126,13 +126,16 @@ def main(argv=None):
             elif key == "?":
                 print(HELP)
             elif key == "h":
-                if player.state == "holding":
-                    player.move_to((0.0, 0.0, 0.0)) # glide back, do not jump
+                if player.state == "playing":
+                    player.stop()
+                if player.state in ("holding", "stopped"):
+                    player.move_to((0.0, 0.0, 0.0))  # glide back, do not jump
                 else:
                     player.home()
                 print("holding at the centre")
             elif key and key in "adwsrf":
                 if player.state == "playing":
+                    player.stop()
                     print("pause first (p)")
                     continue
                 d = {"a": (-step, 0, 0), "d": (step, 0, 0), "w": (0, step, 0),
