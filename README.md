@@ -111,14 +111,8 @@ How the work is split:
 
 # Screenshots
 
-### Full 3D assembly
-|Description|Photos|
-|---|---|
-|Finished project|![Finished project]()|
-
-
 ## PCB
-#### PCB kiCAD
+#### PCB KiCAD
 | Front (transducer side) | Back (driver side) |
 | --- | --- |
 | ![PCB front](docs/assets/AV3DPCBkicadfront.png) | ![PCB back](docs/assets/AV3DPCBkicadback.png) |
@@ -129,11 +123,11 @@ How the work is split:
 | PCB Front 3D render (transducer side) | PCB Back 3D render (driver side) |
 | --- | --- |
 | ![PCB front](docs/assets/AV3DPCBfront.png) | ![PCB back](docs/assets/AV3DPCBback.png) |
-|**Front side angle**|**Transducer arrays (right side)**|
+|**Front side angle**|**Transducer arrays (right side, zoomed in)**|
 |![PCB front side angle](docs/assets/AV3D3drenderfrontsideangle.png)|![PCB Transducer array](docs/assets/AV3D3drendertransducerarray.png)|
-|**PCB left side bottom**|**PCB left side top**|
+|**PCB left side bottom (zoomed in)**|**PCB left side top (zoomed in)**|
 |![PCB left side bottom](docs/assets/AV3D3drenderbottomleft.png)|![PCB left side top](docs/assets/AV3D3drendertopleft.png)|
-|**PCB left side**||
+|**PCB left side (zoomed in)**||
 |![PCB left side](docs/assets/AV3D3drenderleftside.png)||
 
 
@@ -142,14 +136,14 @@ How the work is split:
 | --- | --- |
 |CAD model|![CAD model]()|
 |Right Side view|![CAD model (Right Side view)]()|
-|Left side view|![CAD model (Right Side view)]()|
-|Front side view|![CAD model (Right Side view)]()|
-|Back side view| ![CAD model (Right Side view)]()|
-|Top view|![CAD model (Right Side view)]()|
-|Bottom view|![CAD model (Right Side view)]()|
+|Left side view|![CAD model (Left Side view)]()|
+|Front side view|![CAD model (Front Side view)]()|
+|Back side view| ![CAD model (Back Side view)]()|
+|Top view|![CAD model (Top view)]()|
+|Bottom view|![CAD model (Bottom view)]()|
 
 #### Finished Project 3d render
-|Desription|Photos|
+|Description|Photos|
 | --- | --- |
 |image|![image]()|
 
@@ -169,7 +163,7 @@ How the work is split:
 
 Coming soon: [link to demo video (on youtube)]()
 
-### Final product
+### Final product (Full 3D assembly)
 
 Coming soon: photos of the finished build.
 >- ![Front](images/render.png)
