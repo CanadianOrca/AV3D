@@ -145,7 +145,9 @@ How the work is split:
 #### Finished Project 3d render
 |Description|Photos|
 | --- | --- |
-|image|![image]()|
+|3d render of the finished project|![image]()|
+|Top|![3D render top]()|
+
 
 
 
