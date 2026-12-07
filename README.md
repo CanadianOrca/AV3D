@@ -183,21 +183,31 @@ Coming soon: [link to demo video (on youtube)]()
 
 Coming soon: photos of the finished build.
 >- ![Front](images/render.png)
+**Front of AV3D**
 
 >- ![Back](images/render.png)
+**Back of AV3D**
 
 >- ![Left side](images/render.png)
+**Left of AV3D**
 
 >- ![Right side](images/render.png)
+**Right of AV3D**
 
 >- ![Top PCB Board](images/render.png)
+**AV3D Top PCB board**
 
 >- ![Bottom PCB board](images/render.png)
+**AV3D Bottom PCB board**
 
 >- ![Project in Operation](images/render.png)
+**AV3D in operation**
 
->- ![3D render](images/render.png)
+>- ![3D printed top casing](images/render.png)
+**3D printed top casing for AV3D**
 
+>-  ![3D printed bottom casing]()
+**3D printed bottom casing for AV3D**
 
 
 ---
