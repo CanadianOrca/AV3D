@@ -143,11 +143,25 @@ How the work is split:
 |Bottom view|![CAD model (Bottom view)]()|
 
 #### Finished Project 3d render
-|Description|Photos|
+Description|Photos|
 | --- | --- |
-|3d render of the finished project|![image]()|
-|Top|![3D render top]()|
-
+|3D render of the finished project|![image]()|
+|Angled view front + left side|![3D render front angled]()|
+|Angled front view close up|![front angled close up view]()|
+|Angled front view with no glass |![angled front view with no class]()|
+|Back view angled|![back view angled]()|
+|3D render left side|![3D render left]()|
+|3D render right side|![3D render right]()|
+|3D render top view |![3D render top]()|
+|3D render bottom|![3D render bottom]()|
+|Bottom angled|![Bottom angled]()|
+|Top PCB casing |![top PCB casing]()|
+|Bottom PCB casing|![Base PCB casing]()|
+|Top casing|![top casing]()|
+|Base casing|![base casing]()|
+|Frame with no walls|![frame w no walls]()|
+|LED housing 1|![LED housing 1]()|
+|LED housing 2|![LED housing 2]()|
 
 
 
