@@ -30,7 +30,7 @@ This is our Hackclub **Fallen** project, that will hopefully let *us* go to **Sh
 >       - [Schematic](#schematic)
 >       - [3D render](#3d-render)
 >       - [Final product (build submission)](#final-product-build-submission)
-> - [How the important parts work](#how-the-important-parts-work)
+> - [How does the project work?](#how-does-our-project-work)
 > - [What is in our repo?](#whats-in-this-repo)
 > - [Screenshots](#screenshots)
 > - [Basic Specs](#basic-specs)
@@ -81,10 +81,9 @@ From the bead trapped in the pocket made by the transducers with those sound wav
 >
 
 ---
+## How does our project work?
 
-
-## How important parts work
-
+### How important parts work
 How the work is split:
 
 - **Raspberry Pi Zero 2 W:**  The Raspberry pi works out how each transducer should be timed in python, as well as the phase of every transducer for each point in a shape and sends the result to both boards over SPI.
@@ -97,6 +96,35 @@ How the work is split:
 - **Custom PCB for AV3D**: 2 PCB boards designed in KiCad, assembled by JLCPCB, each holding 144 transducers, one facing the bead from the top, other facing the bottom.
 - **Mean Well GST160A12-R7B, 12 V desktop adapter**: Main power supply unit that runs both PCBs.
 
+### Basic specs (Improtant Parts)
+
+| **Sound**| |
+| ---| --- |
+| Transducer |Manorshi MSO-P1Z1040DH07T 10 mm 40 kHz transducers × 330 (288 used) |
+|  Drivers |TC4428A drivers (288 on PCB) |
+
+|**Control**  | |
+| ---| --- |
+| Controller | Raspberry Pi Zero 2 W (SPI to the boards) |
+| FPGAs | Tang Nano 20K (1 per board, 2 total) |
+|PCBs| two custom made PCB boards by JLCPCB |
+| Shift Register|TI SN74AHC595 (18 on the PCB) |
+
+| **Power**| |
+| ---| --- |
+|Power supply |Mean Well GST160A12-R7B, 12 V 11.5 A adapter|
+| Fuse|5 A slow-blow Fuse|
+
+| **Lighting**| |
+|--- |--- |
+|LEDs |1 W 6-pin RGB LEDs |
+
+| **USE**| |
+|--- |--- |
+|Foam beads | Polystyrene foam beads, 1–3 mm|
+|CAD frame| Holds the two PCBs|
+
+
 |Photos of some parts that we are using||
 |---|--|
 |Transducers|![Transducers](docs/assets/transducers.png)|
@@ -105,6 +133,7 @@ How the work is split:
 |Raspberry Pi Zero 2 W|![raspberry pi](docs/assets/raspberrypi.jpg)|
 |Power supply|![psu](docs/assets/psu.jpg)|
 |LEDs|![leds](docs/assets/LEDs.jpg)|
+|||
 ---
 
 
@@ -145,7 +174,7 @@ How the work is split:
 #### Finished Project 3d render
 Description|Photos|
 | --- | --- |
-|3D render of the finished project|![image]()|
+|3D render of the finished project|![3D render]()|
 |Angled view front + left side|![3D render front angled]()|
 |Angled front view close up|![front angled close up view]()|
 |Angled front view with no glass |![angled front view with no class]()|
@@ -209,39 +238,6 @@ Coming soon: photos of the finished build.
 >-  ![3D printed bottom casing]()
 **3D printed bottom casing for AV3D**
 
-
----
-
-
-
-
-## Basic specs (Improtant Parts)
-
-| **Sound**| |
-| ---| --- |
-| Transducer |Manorshi MSO-P1Z1040DH07T 10 mm 40 kHz transducers × 330 (288 used) |
-|  Drivers |TC4428A drivers (288 on PCB) |
-
-|**Control**  | |
-| ---| --- |
-| Controller | Raspberry Pi Zero 2 W (SPI to the boards) |
-| FPGAs | Tang Nano 20K (1 per board, 2 total) |
-|PCBs| two custom made PCB boards by JLCPCB |
-| Shift Register|TI SN74AHC595 (18 on the PCB) |
-
-| **Power**| |
-| ---| --- |
-|Power supply |Mean Well GST160A12-R7B, 12 V 11.5 A adapter|
-| Fuse|5 A slow-blow Fuse|
-
-| **Lighting**| |
-|--- |--- |
-|LEDs |1 W 6-pin RGB LEDs |
-
-| **USE**| |
-|--- |--- |
-|Foam beads | Polystyrene foam beads, 1–3 mm|
-|CAD frame| Holds the two PCBs|
 
 ---
 
