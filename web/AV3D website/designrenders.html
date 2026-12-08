@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About Project AV3D, an acoustophoretic volumetric display.">
+    <title>About | Project AV3D</title>
+    <link rel="stylesheet" href="barishiansheet.css">
+</head>
+<body>
+    <header>
+        <div class="wrapper">
+            <div class="header"></div>
+            <h1 class="logo"><a href="designrenders.html">Project AV3D design renders</a></h1>
+        </div>
+        <div class="wrapper topBottomBordersOut">
+            <nav class="main-nav" aria-label="Main">
+                <ul class="nav">
+                    <li class="menu"><a href="Index.html">Home</a></li>
+                    <li class="menu has-submenu">
+                        <a href="about.html" aria-current="page" aria-haspopup="true">About <span aria-hidden="true">&#9662;</span></a>
+                        <ul class="submenu">
+                            <li><a href="about.html" aria-current="page">About AV3D</a></li>
+                            <li><a href="whywemadethisproject.html">Why We Made It</a></li>
+                            <li><a href="howdoesitwork.html">How It Works</a></li>
+                            <li><a href="howtouse.html">How to Use</a></li>
+                        </ul>
+                    </li>
+                    <li class="menu has-submenu">
+                        <a href="gallery.html" aria-haspopup="true">Gallery <span aria-hidden="true">&#9662;</span></a>
+                        <ul class="submenu">
+                            <li><a href="gallery.html">Finished Project Images</a></li>
+                            <li><a href="designrenders.html">Design Renders</a></li>
+                        </ul>
+                    </li>
+                    <li class="menu"><a href="demo.html">Demo</a></li>
+                    <li class="menu"><a href="credits.html">Credits</a></li>
+                    <li class="menu"><a href="contacts.html">Contacts</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <h2 id="example1">Design Renders</h2>
+    <p>Welcome to our design renders gallery! Here you will find 3D renders of our design, including 3D renders of the AV3D PCB, and the CAD model used in the design. Enjoy browsing through our work!</p>
+<div class="slideshow-container" id="gallery">
+
+
+
+  <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+  <a class="next" onclick="plusSlides(1)">&#10095;</a>
+</div>
+
+
+
+
+<div id="dots" style="text-align:center"></div>
+
+<script>
+const photos = [
+  ["https://github.com/CanadianOrca/AV3D/blob/main/docs/assets/AV3DPCBfront.png?raw=true","PCB (Front side render)"],
+  ["https://github.com/CanadianOrca/AV3D/blob/main/docs/assets/AV3DPCBback.png?raw=true", "PCB (Back side render)"],
+  ["https://github.com/CanadianOrca/AV3D/blob/main/docs/assets/AV3D3drenderfrontsideangle.png?raw=true", "PCB (Front side angled render)"],
+  ["https://github.com/CanadianOrca/AV3D/blob/main/docs/assets/AV3D3drendertransducerarray.png?raw=true", "PCB (Transducer arrays (Right side)"],
+  ["https://github.com/CanadianOrca/AV3D/blob/main/docs/assets/AV3D3drenderbottomleft.png?raw=true", "PCB (Left side bottom)"],
+  ["https://github.com/CanadianOrca/AV3D/blob/main/docs/assets/AV3D3drendertopleft.png?raw=true", "PCB (Left side top)"],
+  ["https://github.com/CanadianOrca/AV3D/blob/main/docs/assets/AV3D3drendertopleft.png?raw=true", "PCB (left side zoomed in)"],
+  ["images/gallery-05.jpg", "CAD model render (Top view)"],
+  ["images/gallery-06.jpg", "CAD model render (Left side view)"],
+  ["images/gallery-07.jpg", "CAD model render (Front view)" ],
+  ["images/gallery-08.jpg", "CAD model render (Back view)"],
+  ["images/gallery-09.jpg", "CAD model render (Bottom view)"],
+  ["images/gallery-10.jpg", "Finished project 3D render"],
+  ["images/gallery-11.jpg", "Finished project 3D render (Side view)"],
+  ["images/gallery-12.jpg", "Finished project 3D render (Top view)"],
+  ["images/gallery-13.jpg", "Finished project 3D render (Back view)"],
+  ["images/gallery-15.jpg", "Finished project 3D render (Back view angled)"],
+  ["images/gallery-14.jpg", "Finished project 3D render (Front view)"],
+  ["images/gallery-15.jpg", "Finished project 3D render (Front + left side view angled)"],
+  ["images/gallery-15.jpg", "Finished project 3D render (Front angled close up view)"],
+  ["images/gallery-15.jpg", "Finished project 3D render (Front angled view with no glass)"],
+  ["images/gallery-15.jpg", "Finished project 3D render (Bottom view)"],
+  ["images/gallery-15.jpg", "Finished project 3D render (Bottom angled view)"],
+  ["images/gallery-15.jpg", "Finished project 3D render (Top PCB casing)"],
+  ["images/gallery-15.jpg", "Finished project 3D render (Bottom PCB casing)"],
+  ["images/gallery-15.jpg", "Finished project 3D render (Top casing)"],
+  ["images/gallery-15.jpg", "Finished project 3D render (Base casing)"],
+  ["images/gallery-15.jpg", "Finished project 3D render (Frame with no walls)"],
+  ["images/gallery-15.jpg", "Finished project 3D render (LED housing 1)"],
+  ["images/gallery-15.jpg", "Finished project 3D render (LED housing 2)"],
+  ["images/gallery-15.jpg", "Finished project 3D render (Bottom view)"],
+  ["images/gallery-15.jpg", "Finished project 3D render (Bottom view)"],
+  
+];
+  
+
+const gallery = document.getElementById("gallery");
+const dotBox = document.getElementById("dots");
+
+
+photos.forEach(function (photo, i) {
+  const slide = document.createElement("div");
+  slide.className = "mySlides fade";
+  slide.innerHTML =
+    
+    '<div class="numbertext">' + (i + 1) + " / " + photos.length + "</div>" + 
+    '<img src="' + photo[0] + '" alt="' + photo[1] + '">' +
+    '<div class="text">' + photo[1] + "</div>";
+  gallery.insertBefore(slide, gallery.querySelector(".prev"));
+
+  const dot = document.createElement("span");
+  dot.className = "dot";
+  dot.onclick = function () { currentSlide(i + 1); };
+  dotBox.appendChild(dot);
+});
+
+
+let slideIndex = 1;
+showSlides(slideIndex);
+
+
+function plusSlides(n) {
+  showSlides(slideIndex += n);
+}
+
+
+function currentSlide(n) {
+  showSlides(slideIndex = n);
+}
+
+function showSlides(n) {
+  
+  const slides = document.getElementsByClassName("mySlides");
+  const dots = document.getElementsByClassName("dot");
+
+  if (n > slides.length) slideIndex = 1;
+  if (n < 1) slideIndex = slides.length;
+
+  
+  for (let i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";
+    dots[i].classList.remove("active");
+  }
+
+  slides[slideIndex - 1].style.display = "block";
+ 
+  dots[slideIndex - 1].classList.add("active");
+}
+</script>
+
+    </body>
+    </html>
+
+    
