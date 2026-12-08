@@ -71,10 +71,11 @@ const photos = [
   ["images/gallery-08.jpg", "CAD model render (Back view)"],
   ["images/gallery-09.jpg", "CAD model render (Bottom view)"],
   ["images/gallery-10.jpg", "Finished project 3D render"],
-  ["images/gallery-11.jpg", "Finished project 3D render (Side view)"],
+  ["images/gallery-11.jpg", "Finished project 3D render (Left side view)"],
+  ["images/gallery-11.jpg", "Finished project 3D render (Right side view)"],
   ["images/gallery-12.jpg", "Finished project 3D render (Top view)"],
   ["images/gallery-13.jpg", "Finished project 3D render (Back view)"],
-  ["images/gallery-15.jpg", "Finished project 3D render (Back view angled)"],
+  ["images/gallery-15.jpg", "Finished project 3D render (Back + right side view angled)"],
   ["images/gallery-14.jpg", "Finished project 3D render (Front view)"],
   ["images/gallery-15.jpg", "Finished project 3D render (Front + left side view angled)"],
   ["images/gallery-15.jpg", "Finished project 3D render (Front angled close up view)"],
@@ -90,9 +91,9 @@ const photos = [
   ["images/gallery-15.jpg", "Finished project 3D render (LED housing 2)"],
   ["images/gallery-15.jpg", "Finished project 3D render (Bottom view)"],
   ["images/gallery-15.jpg", "Finished project 3D render (Bottom view)"],
-  
+
 ];
-  
+
 
 const gallery = document.getElementById("gallery");
 const dotBox = document.getElementById("dots");
@@ -102,8 +103,8 @@ photos.forEach(function (photo, i) {
   const slide = document.createElement("div");
   slide.className = "mySlides fade";
   slide.innerHTML =
-    
-    '<div class="numbertext">' + (i + 1) + " / " + photos.length + "</div>" + 
+
+    '<div class="numbertext">' + (i + 1) + " / " + photos.length + "</div>" +
     '<img src="' + photo[0] + '" alt="' + photo[1] + '">' +
     '<div class="text">' + photo[1] + "</div>";
   gallery.insertBefore(slide, gallery.querySelector(".prev"));
@@ -129,21 +130,21 @@ function currentSlide(n) {
 }
 
 function showSlides(n) {
-  
+
   const slides = document.getElementsByClassName("mySlides");
   const dots = document.getElementsByClassName("dot");
 
   if (n > slides.length) slideIndex = 1;
   if (n < 1) slideIndex = slides.length;
 
-  
+
   for (let i = 0; i < slides.length; i++) {
     slides[i].style.display = "none";
     dots[i].classList.remove("active");
   }
 
   slides[slideIndex - 1].style.display = "block";
- 
+
   dots[slideIndex - 1].classList.add("active");
 }
 </script>
@@ -151,4 +152,3 @@ function showSlides(n) {
     </body>
     </html>
 
-    
