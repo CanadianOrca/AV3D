@@ -19,18 +19,23 @@ This is our Hackclub **Fallen** project, that will hopefully let *us* go to **Sh
 ---
 
 > ## Table of Contents
->- [AV3D ("Avid") – a levitating 3D display](#PROJECT-AV3D-(Acoustic-Levitation-Volumetric-Display))
+>   - [AV3D ("Avid") – a levitating 3D display](#PROJECT-AV3D-(Acoustic-Levitation-Volumetric-Display))
 >   - [Why we made it](#why-we-made-it)
 >   - [What even is our project?](#what-even-is-our-project) ![thinking monkey](https://s.yimg.com/lo/mysterio/api/9b1e38019f04650961897c1e01fb28e2516c81eb4057ed7c00ebdf5700ba8f04/lightyear_networkapi/resizefill_w720_h480%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fknow_your_meme_909%2Fc5f02a6432ec9dffe31ad021803be151)
 >   - [How to use our project](#how-to-use-our-project)
 >   - [Screenshots](#screenshots)
 >       - [Full 3D assembly](#full-3d-assembly)
 >       - [PCB](#pcb)
->       - [Board map](#board-map)
->       - [Schematic](#schematic)
->       - [3D render](#3d-render)
+>           - [PCB KiCAD](#pcb-kicad)
+>       - [Schematics](#schematics)
+>       - [3D render](#3d-renders)
+>           - [PCB 3D renders](#pcb-3d-renders)
+>           - [CAD model 3D renders](#cad-model-3d-render)
+>           - [Finished Project 3D renders](#finished-project-3d-render)
 >       - [Final product (build submission)](#final-product-build-submission)
 > - [How does the project work?](#how-does-our-project-work)
+>     - [How the work is split](#how-the-work-is-split)
+>     - [Basic specs](#basic-specs-improtant-parts)
 > - [What is in our repo?](#whats-in-this-repo)
 > - [Screenshots](#screenshots)
 > - [Basic Specs](#basic-specs)
@@ -84,7 +89,7 @@ From the bead trapped in the pocket made by the transducers with those sound wav
 ## How does our project work?
 
 ### How important parts work
-How the work is split:
+ #### How the work is split:
 
 - **Raspberry Pi Zero 2 W:**  The Raspberry pi works out how each transducer should be timed in python, as well as the phase of every transducer for each point in a shape and sends the result to both boards over SPI.
 - **Tang Nano 20K FPGA:** (one on each board) The Tang Nano 20K FPGA stores the shape and plays it back with exact timing. The top board sends sync signals to the bottom board so they stay in step.
@@ -146,7 +151,13 @@ How the work is split:
 | --- | --- |
 | ![PCB front](docs/assets/AV3DPCBkicadfront.png) | ![PCB back](docs/assets/AV3DPCBkicadback.png) |
 
-### 3D renders
+## Schematics
+| PCB schematic | PCB schematic (zoomed in)|
+| --- | --- |
+![Schematic](docs/assets/AV3DPCBshematic.png)|![Schematic (zoomed in)](docs/assets/AV3Dshematiczoomedin.png)|
+
+
+## 3D renders
 
 #### PCB 3D Renders
 | PCB Front 3D render (transducer side) | PCB Back 3D render (driver side) |
@@ -160,7 +171,7 @@ How the work is split:
 |![PCB left side](docs/assets/AV3D3drenderleftside.png)||
 
 
-#### CAD model 3D render
+## CAD model 3D render
 |Desription|Photos|
 | --- | --- |
 |CAD model|![CAD model]()|
@@ -171,7 +182,7 @@ How the work is split:
 |Top view|![CAD model (Top view)]()|
 |Bottom view|![CAD model (Bottom view)]()|
 
-#### Finished Project 3d render
+## Finished Project 3d render
 Description|Photos|
 | --- | --- |
 |3D render of the finished project|![3D render]()|
@@ -194,10 +205,6 @@ Description|Photos|
 
 
 
-### Schematics
-| PCB schematic | PCB schematic (zoomed in)|
-| --- | --- |
-![Schematic](docs/assets/AV3DPCBshematic.png)|![Schematic (zoomed in)](docs/assets/AV3Dshematiczoomedin.png)|
 
 ---
 
