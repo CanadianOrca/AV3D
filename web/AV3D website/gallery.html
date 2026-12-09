@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Project AV3D Gallery</title>
+    <title>Gallery | Project AV3D</title>
     <link rel="stylesheet" href="barishiansheet.css"/>
 </head>
 <body>
@@ -43,8 +43,8 @@
 <body>
 
  <p> Welcome to our gallery! Here you will find images of our completed project, including PCB images, CAD models, and more. Enjoy browsing through our work!</p>
- 
- 
+
+
 <h2 id="example1">Gallery</h2>
 
 <div class="slideshow-container" id="gallery">
@@ -111,8 +111,8 @@ photos.forEach(function (photo, i) {
   const slide = document.createElement("div");
   slide.className = "mySlides fade";
   slide.innerHTML =
-    
-    '<div class="numbertext">' + (i + 1) + " / " + photos.length + "</div>" + 
+
+    '<div class="numbertext">' + (i + 1) + " / " + photos.length + "</div>" +
     '<img src="' + photo[0] + '" alt="' + photo[1] + '">' +
     '<div class="text">' + photo[1] + "</div>";
   gallery.insertBefore(slide, gallery.querySelector(".prev"));
@@ -138,21 +138,21 @@ function currentSlide(n) {
 }
 
 function showSlides(n) {
-  
+
   const slides = document.getElementsByClassName("mySlides");
   const dots = document.getElementsByClassName("dot");
 
   if (n > slides.length) slideIndex = 1;
   if (n < 1) slideIndex = slides.length;
 
-  
+
   for (let i = 0; i < slides.length; i++) {
     slides[i].style.display = "none";
     dots[i].classList.remove("active");
   }
 
   slides[slideIndex - 1].style.display = "block";
- 
+
   dots[slideIndex - 1].classList.add("active");
 }
 </script>
