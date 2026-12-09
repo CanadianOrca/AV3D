@@ -187,22 +187,27 @@ From the bead trapped in the pocket made by the transducers with those sound wav
 Description|Photos|
 | --- | --- |
 |3D render of the finished project|![3D render]()|
-|Angled view front + left side|![3D render front angled]()|
-|Angled front view close up|![front angled close up view]()|
-|Angled front view with no glass |![angled front view with no class]()|
-|Back view angled|![back view angled]()|
+|finished project 3D dissected render finished project|![dissected render](docs/assets/AV3D3drenderallparts.png)|
+|Front view|![3D render front view](docs/assets/AV3D3drenderfrontview.webp)|
+|Angled view front + left side|![3D render front angled](docs/assets/3Drenderangled.jpg)|
+|Angled front view close up|![front angled close up view](docs/assets/AV3D3drenderfrontcloseup.webp)|
+|Front side + back view |![front side plus back view](docs/assets/3Drenderrightsideback.webp)|
+|Angled front view with no glass |![angled front view with no walls](docs/assets/AV3D3drenderframewithnowalls.webp)|
+|Back view|![back view]()|
+|Back view angled|![back view angled](docs/assets/AV3D3Drenderbackright.webp)|
+|Back + left side view angled|![back + left side view](docs/assets/AV3D3Drenderbackandleft.png)|
 |3D render left side|![3D render left]()|
 |3D render right side|![3D render right]()|
-|3D render top view |![3D render top]()|
+|3D render top view |![3D render top](docs/assets/AV3D3drendertopview.webp)
 |3D render bottom|![3D render bottom]()|
-|Bottom angled|![Bottom angled]()|
+|Bottom angled|![Bottom angled](docs/assets/AV3D3drenderbottomangled.webp)|
 |Top PCB casing |![top PCB casing]()|
-|Bottom PCB casing|![Base PCB casing]()|
+|Bottom PCB casing|![Base PCB casing](docs/assets/AV3D3drenderbottombasewithpcb.webp)|
 |Top casing|![top casing]()|
-|Base casing|![base casing]()|
-|Frame with no walls|![frame w no walls]()|
-|LED housing 1|![LED housing 1]()|
-|LED housing 2|![LED housing 2]()|
+|Base casing|![base casing](docs/assets/AV3D3drenderbottombase.webp)|
+|Frame with no walls|![frame w no walls](docs/assets/AV3D3drenderframewithnowalls.webp)|
+|Rear LED housing |![LED housing 1](docs/assets/AV3DLEDhousingrear1.webp)|
+|LED housing empty |![LED housing 2](docs/assets/AV3D3drenderledhousingempty2.webp)|
 
 
 
