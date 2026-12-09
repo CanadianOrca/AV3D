@@ -205,7 +205,7 @@ Description|Photos|
 |Bottom PCB casing|![Base PCB casing](docs/assets/AV3D3drenderbottombasewithpcb.webp)|
 |Top casing|![top casing]()|
 |Base casing|![base casing](docs/assets/AV3D3drenderbottombase.webp)|
-|Frame with no walls|![frame w no walls](docs/assets/AV3D3drenderframewithnowalls.webp)|
+|Frame with no walls|![frame with no walls](docs/assets/AV3D3drenderframewithnowalls.webp)|
 |Rear LED housing |![LED housing 1](docs/assets/AV3DLEDhousingrear1.webp)|
 |LED housing empty |![LED housing 2](docs/assets/AV3D3drenderledhousingempty2.webp)|
 
@@ -219,7 +219,7 @@ Description|Photos|
 
 ### Demo video
 
-Coming soon: [link to demo video (on youtube)]()
+Coming soon: [link to demo video (on youtube so, if watching in china please have a VPN that would run.)]()
 
 ### Final product (Full 3D assembly)
 

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finished Product Images | Project AV3D</title>
+    <link rel="stylesheet" href="barishiansheet.css"/>
+</head>
+<body>
+    <header>
+        <div class="wrapper">
+            <div class="header"></div>
+            <h1 class="logo"><a href="gallery.html"></a></h1>
+        </div>
+        <div class="wrapper topBottomBordersOut">
+            <nav class="main-nav" aria-label="Main">
+                <ul class="nav">
+                    <li class="menu"><a href="Index.html">Home</a></li>
+                    <li class="menu has-submenu">
+                        <a href="about.html" aria-current="page" aria-haspopup="true">About <span aria-hidden="true">&#9662;</span></a>
+                        <ul class="submenu">
+                            <li><a href="about.html" aria-current="page">About AV3D</a></li>
+                            <li><a href="whywemadethisproject.html">Why We Made It</a></li>
+                            <li><a href="howdoesitwork.html">How It Works</a></li>
+                            <li><a href="howtouse.html">How to Use</a></li>
+                        </ul>
+                    </li>
+                    <li class="menu has-submenu">
+                        <a href="gallery.html" aria-haspopup="true">Gallery <span aria-hidden="true">&#9662;</span></a>
+                        <ul class="submenu">
+                            <li><a href="gallery.html">Finished Project Images</a></li>
+                            <li><a href="finishedproductimages.html">Finished Project Images</a></li>
+                            <li><a href="designrenders.html">Design Renders</a></li>
+                        </ul>
+                    </li>
+                    <li class="menu"><a href="demo.html">Demo</a></li>
+                    <li class="menu"><a href="credits.html">Credits</a></li>
+                    <li class="menu"><a href="contacts.html">Contacts</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+<body>
+
+ <p> Welcome to the finished product images page of project AV3D! Here you will find images of our fully completed project, including images of the completed PCB, LED arrays, and successfully soldered transducers. </p>
+<p>Looking for the demo video? <a href="demo.html">Click here</a>.</p>
+
+<h2 id="example1">Gallery</h2>
+
+<div class="slideshow-container" id="gallery">
+
+
+
+  <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+  <a class="next" onclick="plusSlides(1)">&#10095;</a>
+</div>
+
+
+
+
+<div id="dots" style="text-align:center"></div>
+
+<script>
+
+const photos = [
+["images/gallery-13.jpg", "Finished project"],
+["images/gallery-17.jpg", "Finished project (Angled view)"],
+["images/gallery-14.jpg", "Finished project (Top view)"],
+["images/gallery-15.jpg", "Finished project (Bottom view)"],
+["images/gallery-16.jpg", "Finished project (Front view)"],
+["images/gallery-17.jpg", "Finished project (Back view)"],
+["images/gallery-18.jpg", "Finished project (Left side view)"],
+["images/gallery-19.jpg", "Finished project (Right side view)"],
+["images/gallery-20.jpg", "Finished PCB (Top view )"],
+["images/gallery-21.jpg", "Finished PCB (Bottom view)"],
+["images/gallery-22.jpg", "Placeholder"],
+["images/gallery-14.jpg", "First levitation test"],
+["images/gallery-15.jpg", "AV3D in action"],
+["images/gallery-16.jpg", "Team working on the build"],
+["https://github.com/CanadianOrca/AV3D/blob/main/docs/assets/AV3DPlaceholder.jpg?raw=true", "Placeholder"],
+];
+
+
+const gallery = document.getElementById("gallery");
+const dotBox = document.getElementById("dots");
+
+
+photos.forEach(function (photo, i) {
+  const slide = document.createElement("div");
+  slide.className = "mySlides fade";
+  slide.innerHTML =
+
+    '<div class="numbertext">' + (i + 1) + " / " + photos.length + "</div>" +
+    '<img src="' + photo[0] + '" alt="' + photo[1] + '">' +
+    '<div class="text">' + photo[1] + "</div>";
+  gallery.insertBefore(slide, gallery.querySelector(".prev"));
+
+  const dot = document.createElement("span");
+  dot.className = "dot";
+  dot.onclick = function () { currentSlide(i + 1); };
+  dotBox.appendChild(dot);
+});
+
+
+let slideIndex = 1;
+showSlides(slideIndex);
+
+
+function plusSlides(n) {
+  showSlides(slideIndex += n);
+}
+
+
+function currentSlide(n) {
+  showSlides(slideIndex = n);
+}
+
+function showSlides(n) {
+
+  const slides = document.getElementsByClassName("mySlides");
+  const dots = document.getElementsByClassName("dot");
+
+  if (n > slides.length) slideIndex = 1;
+  if (n < 1) slideIndex = slides.length;
+
+
+  for (let i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";
+    dots[i].classList.remove("active");
+  }
+
+  slides[slideIndex - 1].style.display = "block";
+
+  dots[slideIndex - 1].classList.add("active");
+}
+</script>
+</body>
+</html>
