@@ -186,7 +186,7 @@ From the bead trapped in the pocket made by the transducers with those sound wav
 ## Finished Project 3d render
 Description|Photos|
 | --- | --- |
-|3D render of the finished project|![3D render]()|
+|3D render of the finished project|![3D render](docs/assets)|
 |finished project 3D dissected render finished project|![dissected render](docs/assets/AV3D3drenderallparts.png)|
 |Front view|![3D render front view](docs/assets/AV3D3drenderfrontview.webp)|
 |Angled view front + left side|![3D render front angled](docs/assets/3Drenderangled.jpg)|
@@ -196,15 +196,17 @@ Description|Photos|
 |Back view|![back view]()|
 |Back view + right side angled|![back + right side view angled](docs/assets/AV3D3Drenderbackright.webp)|
 |Back + left side view angled|![back + left side view](docs/assets/AV3D3Drenderbackandleft.png)|
-|3D render left side|![3D render left]()|
+|3D render left side|![3D render left](docs/assets)|
 |3D render right side|![3D render right]()|
-|3D render top view |![3D render top](docs/assets/AV3D3drendertopview.webp)
+|3D render top view |![3D render top](docs/assets/AV3D3drendertopview.webp)|
 |3D render bottom|![3D render bottom]()|
 |Bottom angled|![Bottom angled](docs/assets/AV3D3drenderbottomangled.webp)|
 |Top PCB casing |![top PCB casing]()|
 |Bottom PCB casing|![Base PCB casing](docs/assets/AV3D3drenderbottombasewithpcb.webp)|
-|Top casing|![top casing]()|
+|Top casing|![top casing](/docs/assets/AV3D3drendertopcoverlid.png)|
+|Top casing angled|![top casing angled](docs/assets/AV3D3drendertopcoverlidbottomangledview.png)|
 |Base casing|![base casing](docs/assets/AV3D3drenderbottombase.webp)|
+|Base casing angled view|![base casing angled](docs/assets)|
 |Frame with no walls|![frame with no walls](docs/assets/AV3D3drenderframewithnowalls.webp)|
 |Rear LED housing |![LED housing 1](docs/assets/AV3DLEDhousingrear1.webp)|
 |LED housing empty |![LED housing 2](docs/assets/AV3D3drenderledhousingempty2.webp)|
