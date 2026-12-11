@@ -175,38 +175,37 @@ From the bead trapped in the pocket made by the transducers with those sound wav
 ## CAD model 3D render
 |Desription|Photos|
 | --- | --- |
-|CAD model|![CAD model]()|
-|Right Side view|![CAD model (Right Side view)]()|
-|Left side view|![CAD model (Left Side view)]()|
-|Front side view|![CAD model (Front Side view)]()|
-|Back side view| ![CAD model (Back Side view)]()|
-|Top view|![CAD model (Top view)]()|
-|Bottom view|![CAD model (Bottom view)]()|
+|CAD model|![CAD model](docs/assets/CADmodelrender.png)|
+|Right Side view|![CAD model (Right Side view)](docs/assets/CADmodelright.png)|
+|Left side view|![CAD model (Left Side view)](docs/assets/CADmodelleft.png)|
+|Front side view|![CAD model (Front Side view)](docs/assets/CADmodelfront.png)|
+|Back side view| ![CAD model (Back Side view)](docs/assets/CADmodelback.png)|
+|Top view|![CAD model (Top view)](docs/assets/CADmodeltop.png)|
+|Bottom view|![CAD model (Bottom view)](docs/assets/CADmodelbottom.png)|
 
 ## Finished Project 3d render
 Description|Photos|
 | --- | --- |
-|3D render of the finished project|![3D render](docs/assets)|
+|3D render of the finished project|![3D render](docs/assets/AV3D3rendercase.png)|
 |finished project 3D dissected render finished project|![dissected render](docs/assets/AV3D3drenderallparts.png)|
 |Front view|![3D render front view](docs/assets/AV3D3drenderfrontview.webp)|
 |Angled view front + left side|![3D render front angled](docs/assets/3Drenderangled.jpg)|
 |Angled front view close up|![front angled close up view](docs/assets/AV3D3drenderfrontcloseup.webp)|
 |Front side + back view |![front side plus back view](docs/assets/3Drenderrightsideback.webp)|
 |Angled front view with no walls or top base |![angled front view with no walls](docs/assets/AV3D3drenderframewithnowalls.webp)|
-|Back view|![back view]()|
+|Back view|![back view](docs/assets/AV3D3drenderframeback.png)|
 |Back view + right side angled|![back + right side view angled](docs/assets/AV3D3Drenderbackright.webp)|
 |Back + left side view angled|![back + left side view](docs/assets/AV3D3Drenderbackandleft.png)|
-|3D render left side|![3D render left](docs/assets)|
-|3D render right side|![3D render right]()|
+|3D render left side|![3D render left](docs/assets/AV3D3drenderframeleft.png)|
+|3D render right side|![3D render right](docs/assets/AV3D3drenderframeright.png)|
 |3D render top view |![3D render top](docs/assets/AV3D3drendertopview.webp)|
-|3D render bottom|![3D render bottom]()|
+|3D render bottom|![3D render bottom](docs/assets/AV3D3drenderframebottom.png)|
 |Bottom angled|![Bottom angled](docs/assets/AV3D3drenderbottomangled.webp)|
-|Top PCB casing |![top PCB casing]()|
 |Bottom PCB casing|![Base PCB casing](docs/assets/AV3D3drenderbottombasewithpcb.webp)|
 |Top casing|![top casing](/docs/assets/AV3D3drendertopcoverlid.png)|
 |Top casing angled|![top casing angled](docs/assets/AV3D3drendertopcoverlidbottomangledview.png)|
 |Base casing|![base casing](docs/assets/AV3D3drenderbottombase.webp)|
-|Base casing angled view|![base casing angled](docs/assets)|
+|Base casing angled view|![base casing angled](docs/assets/AV3D3drenderbottomangled.webp)|
 |Frame with no walls|![frame with no walls](docs/assets/AV3D3drenderframewithnowalls.webp)|
 |Rear LED housing |![LED housing 1](docs/assets/AV3DLEDhousingrear1.webp)|
 |LED housing empty |![LED housing 2](docs/assets/AV3D3drenderledhousingempty2.webp)|
